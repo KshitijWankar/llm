@@ -9,6 +9,7 @@ interactions = client.interactions.create(
     model="gemini-3.8-flash",
     input="when he gets the chance to rule winterfell he says he always wanted it ,who says that "
     ""
+
 )
 
 # only gives output text instead of the whole interaction
