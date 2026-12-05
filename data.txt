@@ -1,0 +1,7 @@
+python -explain machine learning simply 
+
+gemini api >model>answer 
+pip-python package installer
+gooogle genai-package name 
+
+from google import genai - we are using google gen ai tool inside the python this means
