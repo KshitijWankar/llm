@@ -1,0 +1,8 @@
+refund policy
+course details
+placement rules
+
+can i get a refund after 5 days?
+so we give llm the data so it can read data and give
+correct answer
+this is RAG Retreival augmented Generation
