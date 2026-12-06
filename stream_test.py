@@ -1,22 +1,22 @@
 from google import genai
 
-# crating a client object that taalks with gemini on behalf of us
-
 client = genai.Client()
-# this is api call
-# client-< gemini client
+
+print("Sending request to Gemini...", flush=True)
+
 stream = client.interactions.create(
     model="gemini-3.8-flash",
-    input="when he gets the chance to rule winterfell he says he always wanted it ,who says that "
-    "",
+    input=(
+        "In Game of Thrones, who says he always wanted to rule Winterfell? "
+        "Explain the character's journey in three short paragraphs."
+    ),
     stream=True,
-
 )
+
 for event in stream:
-    if event.event_type == "step.delta":
-        if event.delta.type == "text":
-            print(event.delta.text, end="", flush=True)
+    print(f"\n[event: {event.event_type}]", flush=True)
 
+    if event.event_type == "step.delta" and event.delta.type == "text":
+        print(event.delta.text, end="", flush=True)
 
-# only gives output text instead of the whole interaction
 print()

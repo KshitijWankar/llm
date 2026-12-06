@@ -1,4 +1,5 @@
 from google import genai
+from google.genai import errors
 
 # crating a client object that taalks with gemini on behalf of us
 
@@ -7,8 +8,11 @@ client = genai.Client()
 # client-< gemini client
 interactions = client.interactions.create(
     model="gemini-3.8-flash",
-    input="when he gets the chance to rule winterfell he says he always wanted it ,who says that "
-    ""
+    input="give me names of top 3 ai startup ",
+    generation_config={
+        "temperature": 1.0,
+        "max_output_tokens": 300
+    }
 
 )
 
