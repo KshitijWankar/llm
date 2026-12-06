@@ -5,3 +5,11 @@ pip-python package installer
 gooogle genai-package name 
 
 from google import genai - we are using google gen ai tool inside the python this means
+
+400-request is wrrong
+401-authetication error
+404 model not found
+429 quota 
+
+500/503
+provider
